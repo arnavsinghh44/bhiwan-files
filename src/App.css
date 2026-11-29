@@ -286,6 +286,7 @@ a {
   font-weight: 400;
   font-size: 48px;
   margin: 12px 0 0;
+  color: #d82b2b !important;
 }
 
 .text-button {
@@ -416,7 +417,7 @@ a {
 }
 
 .production-header h2 span {
-  color: var(--red);
+  color: #d82b2b !important;
 }
 
 .production-header p {
@@ -1121,4 +1122,12 @@ footer {
   .marquee-arrow {
     opacity: 1 !important;
   }
+}
+
+/* FORCE PRODUCTION HOUSE TITLE RED */
+.production-header h2,
+.production-header h2 *,
+.production-header h2 span {
+  color: #d82b2b !important;
+  -webkit-text-fill-color: #d82b2b !important;
 }

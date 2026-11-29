@@ -413,7 +413,7 @@ export default function App() {
 
               <div className="hero-bottom">
                 <span>EST. UNKNOWN</span>
-                <span>BHIVANI, HARYANA</span>
+                <span>BHIWANI, HARYANA</span>
                 <span>11 CLASSIFIED SUBJECTS</span>
               </div>
             </div>
