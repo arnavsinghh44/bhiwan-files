@@ -1076,3 +1076,30 @@ footer {
   .marquee-character-info h3 { font-size: 14px; }
   .marquee-arrow { opacity: 1; width: 29px; height: 29px; }
 }
+/* UNIVERSAL ARROW FIX — prevents emoji-style arrows on mobile */
+
+.arrow,
+.card-arrow,
+.marquee-arrow {
+  font-size: 0 !important;
+  position: relative;
+}
+
+/* Draw arrows using CSS instead of text characters */
+.arrow::before,
+.card-arrow::before,
+.marquee-arrow::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  display: block;
+  transform: rotate(45deg);
+}
+
+/* Keep arrows white/red as appropriate */
+.card-arrow,
+.marquee-arrow {
+  color: white;
+}
