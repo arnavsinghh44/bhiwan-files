@@ -161,12 +161,20 @@ WE WILL FIND OUT.`,
     image: "/guddudr.jpeg",
   },
   {
-    name: "Srikar Andhera",
-    alias: "THE SHADOW",
-    number: "BF-009",
-    description: "A shadowy figure whose story is yet to be fully uncovered.",
-    image: "/srikar.jpeg",
-  },
+  name: "Srikar Andhera",
+  alias: "THE CELL ROMANTIC",
+  number: "BF-009",
+  description: `Srikar Andhera was discovered by Darinda Jain inside his jail cell after three days.
+
+What began as an unfortunate imprisonment soon took an unexpected turn. During his time in the darkness, Srikar developed romantic feelings for Darinda Jain, forming an attachment that would ultimately change the course of both their lives.
+
+When Darinda planned his escape, Srikar became an accomplice, helping him break free from captivity.
+
+But Srikar's affection was tragically misplaced. Darinda Jain, being Darinda, took advantage of his feelings and penetrated his hole.
+
+The archives classify Srikar Andhera as a highly vulnerable individual whose devotion to the Predator ultimately became his greatest weakness.`,
+  image: "/srikar.jpeg",
+},
   {
     number: "BF-010",
     name: "Chuday",
@@ -383,9 +391,9 @@ export default function App() {
               </div>
 
               <h1>
-  <span className="hero-title-white">BHIWANI</span>
-  <span>FILES.</span>
-</h1>
+                <span className="hero-title-white">BHIWANI</span>
+                <span>FILES.</span>
+              </h1>
 
               <p className="hero-description">
                 Every legend has a story.
@@ -527,10 +535,7 @@ export default function App() {
 
       {/* CHARACTER PROFILE */}
       {activeCharacter && (
-        activeCharacter.name === "Srikar Andhera" ? (
-          <div className="srikar-black-screen" />
-        ) : (
-          <section className="profile-page">
+  <section className="profile-page">
             <button
               className="back-button"
               onClick={() => setActiveCharacter(null)}
@@ -599,14 +604,17 @@ export default function App() {
 
                 <button
                   className="primary-button"
-                  onClick={() => setActiveCharacter(null)}
+                  onClick={() => {
+                    setActiveCharacter(null);
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                  }}
                 >
                   RETURN TO ARCHIVE ↗
                 </button>
               </div>
             </div>
           </section>
-        )
+        
       )}
     </div>
   );
